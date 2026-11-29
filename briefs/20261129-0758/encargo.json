@@ -1,0 +1,25 @@
+{
+ "version": 4,
+ "base": "20261129-0758",
+ "marca": "EN BRUTO",
+ "espacio": "COCINA DE EXTERIORES",
+ "tema": {
+  "titulo": "Cubrir la cocina sin encerrar la parrilla",
+  "tesis": "Una cocina exterior más usable necesita sombra y protección de lluvia, pero la cubierta debe resolverse junto con la ubicación y la ventilación de la parrilla."
+ },
+ "formato": "planta",
+ "tono": "serio",
+ "peligro": "Una cubierta incompatible o demasiado próxima a la parrilla puede recibir calor suficiente para incendiar materiales combustibles. Si además se cierran los laterales, los gases de combustión pueden acumularse y exponer a quienes cocinan o se sientan en la barra a monóxido de carbono.",
+ "apertura": "No me lo pediste, pero te lo explico rápido.",
+ "gancho": {
+  "pantalla": "Cubrir no es encerrar",
+  "primer_frame": "En planta, la lluvia cae sobre la barra y aparece una cubierta cuyo borde se aparta de la zona roja de calor de la parrilla."
+ },
+ "cifra_oficio": "",
+ "musica": {
+  "id": "minimal_suave_02",
+  "archivo": "audio/musica/minimal_suave_02.mp3",
+  "volumen": 0.1
+ },
+ "creado": "2026-11-29T07:59:17-05:00"
+}
