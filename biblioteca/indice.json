@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "items": [
+  {
+   "id": "cocinas_lugar_202612011155_0",
+   "tipo": "lugar",
+   "espacio": "COCINAS",
+   "elemento": "Tu cocina te hace caminar de más",
+   "descripcion": "Vista cenital de una cocina doméstica completa, limpia e intacta, en lienzo apaisado de 1088 × 720 px: nevera cerrada a la izquierda del centro, aproximadamente en x350 y300; fregadero y encimera despejada arriba, en x540 y250; estufa a la derecha del centro, en x710 y300. Una isla rectangular grande ocupa el centro inferior, aproximadamente de x450 a x640 y de y390 a y550, con suelo y pasillos visibles a su alrededor; los muebles periféricos enmarcan la composición sin ocultar los recorridos ni las puertas de los equipos, sin personas, texto ni marcas.",
+   "archivo": "biblioteca/cocinas/cocinas_lugar_202612011155_0.jpg",
+   "creado": "2026-12-01",
+   "usos": [
+    "20261201-1155"
+   ]
+  }
+ ]
+}
