@@ -12,6 +12,30 @@
    "usos": [
     "20261201-1155"
    ]
+  },
+  {
+   "id": "ampliacion_d_lugar_202612020826_0",
+   "tipo": "lugar",
+   "espacio": "AMPLIACIÓN DE LA CASA",
+   "elemento": "Losa intacta no significa cimentación suficiente",
+   "descripcion": "Terraza trasera de una casa de Florida, vista en tres cuartos: la fachada y una puerta corrediza quedan al fondo a la izquierda; una losa rectangular de concreto sano, liso y sin grietas ocupa el centro y la derecha, aproximadamente entre x=280 y x=960, y=320 y y=530 del lienzo apaisado de 1088 × 720 px. El borde frontal de la losa es grande y visible, con una sección de terreno compacto debajo hasta y=650; césped en los extremos, sin muebles sobre la losa, sin personas, sin texto ni marcas.",
+   "archivo": "biblioteca/ampliacion_de_la_casa/ampliacion_d_lugar_202612020826_0.jpg",
+   "creado": "2026-12-02",
+   "usos": [
+    "20261202-0826"
+   ]
+  },
+  {
+   "id": "ampliacion_d_detalle_202612020826_1",
+   "tipo": "detalle",
+   "espacio": "AMPLIACIÓN DE LA CASA",
+   "elemento": "Losa intacta no significa cimentación suficiente",
+   "descripcion": "Primer plano en corte de un caso de apoyo insuficiente bajo una terraza: arriba, la base de una pared de bloques descarga sobre una losa delgada de concreto; debajo, la losa apoya directamente sobre tierra, sin una zapata ensanchada bajo esa pared. El suelo se comprime localmente y la losa baja ligeramente en ese punto; mostrar claramente la diferencia entre el espesor de la losa y el volumen del terreno, sin grietas espectaculares, personas, texto, cifras ni marcas.",
+   "archivo": "biblioteca/ampliacion_de_la_casa/ampliacion_d_detalle_202612020826_1.jpg",
+   "creado": "2026-12-02",
+   "usos": [
+    "20261202-0826"
+   ]
   }
  ]
 }
